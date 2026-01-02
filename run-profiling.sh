@@ -1,0 +1,1 @@
+ghc -O2 -prof -fprof-auto -rtsopts -package-env - -outputdir build -o build/main main.hs && ./build/main +RTS -p -poprofiling/$(date '+%Y-%m-%d-%H:%M:%S') -s
